@@ -96,6 +96,9 @@ DevOps isn't a replacement for SDLC, but rather an enhancement or evolution that
       * **Labels:** "Requirements" at the top, followed by "Design," "Implementation," "Testing," "Deployment," "Maintenance" at the bottom.
       * **DevOps Interaction:** DevOps principles are hard to implement in a pure Waterfall model due to its rigidity. However, automation and continuous monitoring can be applied within the testing and maintenance phases.
 
+![image](https://github.com/user-attachments/assets/f6da7d0a-560b-4e05-babb-a15d2af898e4)
+
+
 ### b. Agile Methodology
 
   * **Description:** An iterative and incremental approach, focusing on flexibility, collaboration, and rapid delivery of working software. Breaks projects into small, manageable iterations (sprints).
@@ -103,6 +106,9 @@ DevOps isn't a replacement for SDLC, but rather an enhancement or evolution that
   * **Diagram 4: Agile Iterative Process**
       * **Description:** A circular or spiral diagram showing "Plan," "Design," "Develop," "Test," "Review," "Launch," then looping back to "Plan." Each loop represents an iteration or sprint, delivering a working increment.
       * **DevOps Interaction:** Agile's iterative nature aligns well with DevOps' continuous delivery. DevOps provides the automation and integration needed to make Agile releases truly continuous.
+
+![image](https://github.com/user-attachments/assets/c907f833-c03c-404d-828a-31b42494c7a4)
+
 
 ### c. Scrum
 
@@ -112,6 +118,9 @@ DevOps isn't a replacement for SDLC, but rather an enhancement or evolution that
   * **Diagram 5: Scrum Flow**
       * **Description:** Show a "Product Backlog" feeding into a "Sprint Planning" meeting, which results in a "Sprint Backlog." This then feeds into the "Sprint" (a central box), which has "Daily Scrums" within it. The "Sprint" produces a "Potentially Shippable Increment" and feeds into "Sprint Review" and "Sprint Retrospective."
       * **DevOps Interaction:** Scrum provides the iterative structure, and DevOps provides the technical capabilities (CI/CD, automation) to quickly and reliably deliver the "Potentially Shippable Increment" at the end of each sprint.
+
+![image](https://github.com/user-attachments/assets/69704438-94ba-4bc3-bff7-4bc048acf16b)
+
 
 ### d. Kanban
 
@@ -130,6 +139,9 @@ DevOps isn't a replacement for SDLC, but rather an enhancement or evolution that
           * Another large circle overlapping it labeled "DevOps Principles & Practices."
           * The overlapping section represents where DevOps principles are applied within any SDLC, leading to faster, more reliable, and higher-quality software delivery.
           * Perhaps add smaller circles for "Agile," "Scrum," "Kanban" partially inside the "SDLC" circle, and show their direct interaction with the "DevOps" circle.
+
+![image](https://github.com/user-attachments/assets/d5f952b2-6d32-4b63-8834-50879cf8a245)
+
 
 ## 7\. Key Practices in DevOps
 
